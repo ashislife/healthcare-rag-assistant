@@ -1,0 +1,15 @@
+Hospital Admission Policy
+
+Patients must provide a valid government-issued identity proof at the time of admission.
+
+Emergency patients may be admitted immediately, and identity verification can be completed later.
+
+Patients must submit previous medical records if available.
+
+Advance payment may be required depending on the admission type and insurance coverage.
+
+The hospital reserves the right to refuse admission in cases of fraudulent information.
+
+Visitors are allowed only during designated visiting hours.
+
+Patients are assigned rooms based on availability and medical requirements.

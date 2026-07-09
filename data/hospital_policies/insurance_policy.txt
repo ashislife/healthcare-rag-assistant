@@ -1,0 +1,13 @@
+Hospital Insurance Policy
+
+The hospital accepts insurance from approved insurance providers.
+
+Cashless treatment is available only for eligible insurance plans.
+
+Prior authorization may be required for surgeries and expensive treatments.
+
+Patients are responsible for charges not covered by insurance.
+
+Insurance claims require valid identity proof and policy documents.
+
+Claim processing time depends on the insurance provider.

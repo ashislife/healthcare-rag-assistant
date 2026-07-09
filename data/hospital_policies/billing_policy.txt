@@ -1,0 +1,13 @@
+Hospital Billing Policy
+
+Billing is calculated based on room charges, medical procedures, laboratory tests, medications, and consultation fees.
+
+A detailed bill is generated before discharge.
+
+Payments can be made using cash, credit card, debit card, UPI, or bank transfer.
+
+Patients with insurance should submit valid insurance documents during admission.
+
+Outstanding dues must be cleared before discharge unless approved by hospital management.
+
+Billing disputes should be reported within seven days.

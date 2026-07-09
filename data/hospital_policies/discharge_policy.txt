@@ -1,0 +1,11 @@
+Hospital Discharge Policy
+
+Patients can only be discharged after approval from the treating doctor.
+
+The discharge summary includes diagnosis, treatment, medications, and follow-up instructions.
+
+Final billing must be completed before leaving the hospital.
+
+Patients should collect all prescriptions and medical reports before discharge.
+
+Emergency discharge against medical advice requires signing a consent form.

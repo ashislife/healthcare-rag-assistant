@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+logs/
+*.log
+.vscode/
+.idea/
+
+vectorstore/faiss_index/
+database/healthcare.db
+
+*.db
